@@ -557,8 +557,7 @@ If you use WSA in your research, please cite our [ICLR 2027 paper](https://openr
                Ruidong Chen and Zhenhan Yin and Sen Wang and Zhaoshu Yu and
                Pengpeng Zeng and Xiaofeng Cao and Jingkuan Song and Heng Tao Shen},
   booktitle = {The Fifteenth International Conference on Learning Representations (ICLR)},
-  year      = {2027},
-  url       = {https://openreview.net/forum?id=bfphFLldXq}
+  year      = {2027}
 }
 ```
 
