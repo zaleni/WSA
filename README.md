@@ -1,4 +1,4 @@
-<h1 align="center">WSA: A 3D-Centric World-Spatial-Action Model<br>for Generalizable Robot Control</h1>
+<h1 align="center">WSA<sub>1</sub>: A 3D-Centric World-Spatial-Action Model<br>for Generalizable Robot Control</h1>
 
 <p align="center">
   <img src="assets/WSA_logo.png" alt="WSA" width="300">
@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://zaleni.github.io/WSA1/"><img src="https://img.shields.io/badge/Project%20Page-Website-2EA44F?logo=googlechrome&logoColor=ffffff" alt="Project page"></a>
   <a href="https://github.com/zaleni/WSA"><img src="https://img.shields.io/badge/Repository-GitHub-181717?logo=github" alt="GitHub repository"></a>
+  <a href="https://openreview.net/forum?id=bfphFLldXq"><img src="https://img.shields.io/badge/ICLR%202027-Accepted-2557A7" alt="Accepted at ICLR 2027 — OpenReview"></a>
   <a href="https://arxiv.org/abs/2607.03941"><img src="https://img.shields.io/badge/Paper-arXiv-A6D4FA?logo=arxiv&logoColor=111111" alt="Paper arXiv"></a>
   <a href="https://huggingface.co/collections/zaleni/wsa1"><img src="https://img.shields.io/badge/Models-HuggingFace-FFD21E?logo=huggingface&logoColor=D9D9D9" alt="Hugging Face models"></a>
   <a href="https://robochallenge.ai/competition/cvpr"><img src="https://img.shields.io/badge/%F0%9F%8F%86%20Leaderboard-RoboChallenge-C99A00" alt="RoboChallenge leaderboard"></a>
@@ -28,6 +29,7 @@
 
 ## 🗞️ News
 
+- [2026-12-17]: 🎉 **WSA₁** has been accepted at **ICLR 2027**! [OpenReview](https://openreview.net/forum?id=bfphFLldXq&noteId=ORj4fe2V2f)
 - [2026-07-06]: 🚀 Released **WSA-Large** code, weights, benchmark results, and
   training/evaluation workflows for the 6B Wan2.2-based WSA model.
 - [2026-05-31]: 🎉 Released the WSA-Base training, evaluation, and inference code.
@@ -545,12 +547,12 @@ ablation runs easier from the same codebase.
 
 ## Citation
 
-If you find WSA useful in your research, please cite our [paper](https://arxiv.org/abs/2607.03941):
+If you use WSA in your research, please cite our [paper](https://openreview.net/forum?id=bfphFLldXq), accepted at **ICLR 2027**. The BibTeX entry below is for the [arXiv preprint](https://arxiv.org/abs/2607.03941).
 
 ```bibtex
 @misc{jiang2026wsa,
-  title         = {WSA$_1$: a 3D-Centric World-Spatial-Action Model for Generalizable Robot Control},
-  author        = {Jiahao Jiang and Jianing Zhang and Zhenhan Yin and Ruidong Chen and Sen Wang and Zhaoshu Yu and Pengpeng Zeng and Xiaofeng Cao and Xuanhan Wang and Jingkuan Song and Heng Tao Shen},
+  title         = {{WSA}$_1$: a {3D}-Centric World-Spatial-Action Model for Generalizable Robot Control},
+  author        = {Jiahao Jiang and Jianing Zhang and Xuanhan Wang and Duo Peng and Ruidong Chen and Zhenhan Yin and Sen Wang and Zhaoshu Yu and Pengpeng Zeng and Xiaofeng Cao and Jingkuan Song and Heng Tao Shen},
   year          = {2026},
   eprint        = {2607.03941},
   archivePrefix = {arXiv},
