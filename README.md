@@ -547,17 +547,18 @@ ablation runs easier from the same codebase.
 
 ## Citation
 
-If you use WSA in your research, please cite our [paper](https://openreview.net/forum?id=bfphFLldXq), accepted at **ICLR 2027**. The BibTeX entry below is for the [arXiv preprint](https://arxiv.org/abs/2607.03941).
+If you use WSA in your research, please cite our [ICLR 2027 paper](https://openreview.net/forum?id=bfphFLldXq).
 
 ```bibtex
-@misc{jiang2026wsa,
-  title         = {{WSA}$_1$: a {3D}-Centric World-Spatial-Action Model for Generalizable Robot Control},
-  author        = {Jiahao Jiang and Jianing Zhang and Xuanhan Wang and Duo Peng and Ruidong Chen and Zhenhan Yin and Sen Wang and Zhaoshu Yu and Pengpeng Zeng and Xiaofeng Cao and Jingkuan Song and Heng Tao Shen},
-  year          = {2026},
-  eprint        = {2607.03941},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.RO},
-  url           = {https://arxiv.org/abs/2607.03941}
+@inproceedings{jiang2027wsa,
+  title     = {{WSA$_1$}: a {3D}-Centric World-Spatial-Action Model
+               for Generalizable Robot Control},
+  author    = {Jiahao Jiang and Jianing Zhang and Xuanhan Wang and Duo Peng and
+               Ruidong Chen and Zhenhan Yin and Sen Wang and Zhaoshu Yu and
+               Pengpeng Zeng and Xiaofeng Cao and Jingkuan Song and Heng Tao Shen},
+  booktitle = {The Fifteenth International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=bfphFLldXq}
 }
 ```
 
